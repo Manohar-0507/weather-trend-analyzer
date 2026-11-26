@@ -17,3 +17,7 @@ weather.png
 .DS_Store
 .vscode/
 .idea/
+
+.env
+*.pyc
+Weather.png
